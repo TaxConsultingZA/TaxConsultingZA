@@ -1,4 +1,4 @@
-# 🇿🇦 Tax Consulting South Africa
+# Tax Consulting South Africa
 
 > **On the frontiers of tax technical expertise & optimal compliance assurance**
 
